@@ -1,0 +1,81 @@
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 900px; margin: auto; padding: 20px; color: #333; text-align: center; border: 1px solid #eee; border-radius: 20px; box-shadow: 0 0 30px rgba(0,0,0,0.1); scroll-behavior: smooth;">
+    
+    <div style="background: linear-gradient(135deg, #0d1b2a 0%, #1a3a5f 100%); color: white; padding: 50px 20px; border-radius: 20px; margin-bottom: 10px; border-bottom: 5px solid #d4af37;">
+        <h1 style="font-size: 2.8em; margin: 10px 0; letter-spacing: 2px;">ALPHAX_Trader_</h1>
+        <div style="height: 2px; background: #d4af37; width: 100px; margin: 15px auto;"></div>
+        <p style="font-size: 1.5em; color: #d4af37; font-weight: bold; margin-bottom: 10px;">मासिक लक्ष्य: 50% से 100% रिटर्न</p>
+        <p style="font-size: 1.1em; line-height: 1.6; max-width: 750px; margin: auto; color: #e0e0e0;">
+            "बाजार की विशेष परिस्थितियों में, अपने वर्षों के अनुभव और **अनुशासन** की शक्ति से हमने <b>200% से 500%</b> तक का रिटर्न हासिल करने का हुनर सिद्ध किया है।"
+        </p>
+    </div>
+
+    <div style="background: #000; color: #00ff00; padding: 12px; font-weight: bold; overflow: hidden; white-space: nowrap; border-radius: 5px; margin-bottom: 25px;">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            🔥 **LATEST UPDATES:** &nbsp;&nbsp; 🟢 ₹20,00,000 Paid to VIP Client (02 May) &nbsp;&nbsp; | &nbsp;&nbsp; 🟢 ₹8,50,000 Profit Withdrawal Success &nbsp;&nbsp; | &nbsp;&nbsp; 🟢 ₹15,00,000 Milestone Reached &nbsp;&nbsp; | &nbsp;&nbsp; 🟢 ₹50,000 Small Account Doubled in 15 Days &nbsp;&nbsp; | &nbsp;&nbsp; 🟢 ₹12,00,000 Paid to HNI Investor &nbsp;&nbsp; | &nbsp;&nbsp; 💎 Join the **ALPHAX_Trader_** Growth Challenge!
+        </marquee>
+    </div>
+
+    <div style="display: flex; gap: 20px; justify-content: center; align-items: stretch; flex-wrap: wrap; margin-bottom: 40px;">
+        <div style="border: 2px solid #1a3a5f; border-radius: 15px; padding: 25px; flex: 1; min-width: 280px; background: white; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+            <h3 style="color: #1a3a5f;">मॉडल A (50/50 Share)</h3>
+            <p>लाभ विभाजन: 50% / 50%</p>
+            <p>रिस्क लिमिट: 30% (**SL** सुरक्षा)</p>
+            <a href="#payment-section" style="background: #1a3a5f; color: white; padding: 12px; text-decoration: none; border-radius: 8px; font-weight: bold;">पेमेंट करके शुरू करें</a>
+        </div>
+        <div style="border: 2px solid #28a745; border-radius: 15px; padding: 25px; flex: 1; min-width: 280px; background: #f8fff9; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+            <h3 style="color: #28a745;">मॉडल B (Zero Risk)</h3>
+            <p>लाभ: निर्धारित प्रतिशत</p>
+            <p>रिस्क लिमिट: <b>0% (100% Safe)</b></p>
+            <a href="#payment-section" style="background: #28a745; color: white; padding: 12px; text-decoration: none; border-radius: 8px; font-weight: bold;">पेमेंट करके शुरू करें</a>
+        </div>
+    </div>
+
+    <div style="background: #fff5e6; border: 1px dashed #d4af37; border-radius: 15px; padding: 25px; margin-bottom: 40px; text-align: left;">
+        <h4 style="color: #1a3a5f; margin: 0 0 10px 0;">💡 **अनुशासन** का असली प्रमाण:</h4>
+        <p style="font-style: italic; color: #444; line-height: 1.7;">
+            "अक्सर लोगों को लगता है कि बड़े कैपिटल से पैसा बनाना आसान है। लेकिन मेरा मानना है कि असली चुनौती छोटे कैपिटल को सुरक्षित तरीके से बड़ा करने में है। जो ट्रेडर छोटे फंड को **अनुशासन** से बढ़ा सकता है, उसे बड़े कैपिटल में कभी दिक्कत नहीं आती।"
+        </p>
+    </div>
+
+    <div style="background: #ffffff; border-radius: 20px; padding: 30px; border: 1px solid #eee; margin-bottom: 40px;">
+        <h2 style="color: #1a3a5f; margin-bottom: 25px; border-bottom: 2px solid #d4af37; padding-bottom: 10px; display: inline-block;">🏆 निरंतर सफलता का प्रमाण (Consistency Gallery)</h2>
+        <p style="color: #666; margin-bottom: 30px;">ये स्क्रीनशॉट गवाह हैं कि सही स्ट्रैटेजी और सख्त **अनुशासन** से लगातार प्रॉफिट बनाया जा सकता है। क्लिक करके हर एक ट्रेड की बारीकी देखें:</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 15px; justify-items: center;">
+            <a href="image_0.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_0.png" alt="Trade Proof 1" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_1.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_1.png" alt="Trade Proof 2" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_2.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_2.png" alt="Trade Proof 3" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_3.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_3.png" alt="Trade Proof 4" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_4.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_4.png" alt="Trade Proof 5" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_5.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_5.png" alt="Trade Proof 6" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_6.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_6.png" alt="Trade Proof 7" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_7.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_7.png" alt="Trade Proof 8" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_8.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_8.png" alt="Trade Proof 9" style="width: 100%; height: auto; object-fit: cover;"></a>
+            <a href="image_9.png" target="_blank" style="border: 3px solid white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 10px; overflow: hidden; transition: transform 0.3s;"><img src="image_9.png" alt="Trade Proof 10" style="width: 100%; height: auto; object-fit: cover;"></a>
+        </div>
+        
+        <p style="font-size: 13px; color: #999; margin-top: 20px;">*इमेज पर क्लिक करने से वह नई टैब में बड़ी होकर खुलेगी।</p>
+    </div>
+
+    <div id="payment-section" style="background: #f4f7f6; border-radius: 15px; padding: 40px 20px; border: 2px solid #ddd; margin-bottom: 30px;">
+        <h2 style="color: #1a3a5f; margin-bottom: 20px;">💳 पेमेंट स्कैनर</h2>
+        <img src="https://i.ibb.co/7J0R4Mhg/1000135699.jpg" alt="Payment QR" style="width: 250px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); background: white; padding: 10px;">
+        <p style="margin-top: 20px; font-weight: bold; color: #d9534f; font-size: 1.2em;">UPI ID: 7254930546@ptsbi</p>
+        
+        <div style="background: #fff; border: 1px solid #d9534f; color: #d9534f; padding: 15px; border-radius: 10px; margin-top: 25px; font-size: 14px;">
+            <b>⚠️ सुरक्षा सूचना:</b> यदि निवेश ₹1,00,000 से अधिक है, तो कृपया सुरक्षा कारणों से उसे टुकड़ों में भेजें या पहले WhatsApp पर संपर्क करें।
+        </div>
+    </div>
+
+    <div style="margin-bottom: 40px;">
+        <p style="font-weight: bold; margin-bottom: 15px; color: #555;">पेमेंट के बाद स्क्रीनशॉट यहाँ भेजें:</p>
+        <a href="https://wa.me/917254930546?text=नमस्ते_ALPHAX_Trader_,_मैंने_पेमेंट_कर_दिया_है।" style="display: inline-flex; align-items: center; gap: 15px; background-color: #25D366; color: white; padding: 18px 45px; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.1em; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30"> WhatsApp पर कनेक्ट करें
+        </a>
+    </div>
+
+    <div style="border-top: 1px solid #eee; padding-top: 20px; font-size: 12px; color: #999;">
+        <p>Expertise: ALPHAX_Trader_ | Location: Samastipur, Bihar</p>
+        <p>© 2026 - **अनुशासन** ही सफलता की कुंजी है।</p>
+    </div>
+</div>
